@@ -4,6 +4,12 @@
 
 **Team project** with Dana Belgibek and Diana Akhmetova.
 
+**My role:** I wrote `create_tables.sql`: the 12 tables with their primary keys, foreign keys, `UNIQUE`
+and `CHECK` constraints. These constraints later caught a real error in the sample data (two teams
+with the same coach). I also wrote the SQL queries in `queries.sql` (joins, aggregation, subqueries and
+correlated subqueries). My teammates made the entity-relationship (ER) diagram, the normalization
+documentation and the sample data.
+
 ## Question
 How can a volleyball federation store tournaments, teams, players, matches, set scores and
 sponsors in one database so that the data stays correct and has no repeated information,
