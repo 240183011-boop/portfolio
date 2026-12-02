@@ -10,7 +10,8 @@ sponsors in one database so that the data stays correct and has no repeated info
 and how can SQL answer typical questions about it?
 
 ## Data
-- Sample data in 12 tables, 1,120 rows in total (100 rows in each table except Position, which has 20).
+- Sample data in 12 tables with 57 variables (columns) in total, 2 to 7 per table, and 1,120 rows
+  (100 rows in each table except Position, which has 20).
 - One row is one object of its table: one tournament, one player, one match, one set, and so on.
   For example, one row of SetResult is the score of one set of one match.
 - The data uses real tournament, team and player names, but many values (for example match results
@@ -28,11 +29,10 @@ and how can SQL answer typical questions about it?
 
 ## Main result
 The 12-table design stores each fact once, and its constraints rejected every wrong row in the tests
-(a coach for two teams, a 6th set, a player in a team that does not exist, a negative capacity).
-The constraints also found two real errors in our original insert script, which are now fixed.
-All 30 queries run correctly. The data quality checks show that the sample data is incomplete
-(only 25 of 100 matches have set scores) and that storing sets won twice allowed 2 of those
-25 matches to contradict themselves.
+(a coach for two teams, a 6th set, a player in a team that does not exist, a negative capacity); they
+also found two real errors in our original insert script, which are now fixed. All 30 queries run
+correctly. The data quality checks show that the sample data is incomplete (only 25 of 100 matches
+have set scores) and that storing sets won twice allowed 2 of those 25 matches to contradict themselves.
 
 ![ER diagram of the volleyball database](er_diagram.png)
 
