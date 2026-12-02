@@ -10,6 +10,8 @@ This portfolio shows my data analysis projects in Python.
 - **Programming:** Python
 - **Data collection:** web scraping (requests, BeautifulSoup)
 - **Data analysis:** pandas, NumPy, data cleaning
+- **Databases:** SQL (joins, aggregation, subqueries), database design (ER diagrams,
+  normalization to 3NF), SQLite
 - **Statistics:** hypothesis testing (t-test, Mann-Whitney, correlation tests) with SciPy
 - **Machine learning:** scikit-learn, logistic regression, regularization, random forest,
   model evaluation (accuracy, recall, confusion matrix)
@@ -24,6 +26,9 @@ This portfolio shows my data analysis projects in Python.
 2. **[What Makes a Project Gutenberg Book Popular?](project2-gutenberg-popularity/)** —
    web scraping of the 5,000 most downloaded free e-books, hypothesis tests and a random forest
    show that basic book information explains almost none of a book's popularity (team project).
+3. **[Volleyball Competition Database](project3-volleyball-database/)** —
+   a 12-table SQL database in third normal form with 30 queries, constraint tests and data
+   quality checks for tournaments, teams, players and matches (team project).
 
 ## Education
 - **SDU University** — Statistics and Data Science, 3rd year
