@@ -25,13 +25,16 @@ This portfolio shows my data analysis projects in Python.
    (logistic regression, 85.4% accuracy on new data).
 2. **[What Makes a Project Gutenberg Book Popular?](project2-gutenberg-popularity/)** —
    web scraping of the 5,000 most downloaded free e-books, hypothesis tests and a random forest
-   show that basic book information explains almost none of a book's popularity (team project).
+   show that basic book information explains almost none of a book's popularity
+   (team project; my part: exploratory analysis and hypothesis tests).
 3. **[Volleyball Competition Database](project3-volleyball-database/)** —
    a 12-table SQL database in third normal form with 30 queries, constraint tests and data
-   quality checks for tournaments, teams, players and matches (team project).
+   quality checks for tournaments, teams, players and matches
+   (team project; my part: table design with constraints and the SQL queries).
 4. **[Shoe Prices and Discounts in the FLO Online Store](project4-flo-shoe-prices/)** —
    web scraping and analysis of 4,303 shoes from a Kazakhstani online store: 80% are on sale,
-   and in December boots are discounted less often than other shoes (team project).
+   and in December boots are discounted less often than other shoes
+   (team project; my part: all of the analysis and charts).
 
 ## Education
 - **SDU University** — Statistics and Data Science, 3rd year
