@@ -29,6 +29,9 @@ This portfolio shows my data analysis projects in Python.
 3. **[Volleyball Competition Database](project3-volleyball-database/)** —
    a 12-table SQL database in third normal form with 30 queries, constraint tests and data
    quality checks for tournaments, teams, players and matches (team project).
+4. **[Shoe Prices and Discounts in the FLO Online Store](project4-flo-shoe-prices/)** —
+   web scraping and analysis of 4,303 shoes from a Kazakhstani online store: 80% are on sale,
+   and in December boots are discounted less often than other shoes (team project).
 
 ## Education
 - **SDU University** — Statistics and Data Science, 3rd year
