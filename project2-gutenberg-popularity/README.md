@@ -22,7 +22,8 @@ linked to how often it is downloaded? Can these features predict how popular a b
 - **Web scraping** (requests, BeautifulSoup): search pages sorted by downloads, then each
   book's page, with a pause of about one second between requests.
 - **Cleaning:** removed 147 duplicates, removed the author's name from the end of titles,
-  converted types, flagged outliers with the IQR rule and created new features
+  converted types, flagged outliers (books with far more downloads than the typical range,
+  using the interquartile range rule) and created new features
   (year added, days online, title length, popularity tier).
 - **Exploratory analysis:** summary statistics, skewness and 8 plots.
 - **Hypothesis tests:** Welch t-test and Mann-Whitney test (English vs other books), Pearson
@@ -34,13 +35,12 @@ linked to how often it is downloaded? Can these features predict how popular a b
 - **Dashboard:** an interactive Streamlit app (`app.py`) to filter and explore the books.
 
 ## Main result
-Popularity is very uneven: *Frankenstein* had 146,193 downloads in 30 days, while half of the
-books had fewer than 4,197. Simple information about a book explains almost none of this.
-English books have a higher average only because of a few best-sellers (the medians are almost
-the same and the Mann-Whitney test finds no difference, p = 0.43), title length and title mood
-show no meaningful link, and time on the site has only a weak positive link (r = 0.15).
-The random forest predicts the popularity tier correctly for 27% of books, close to the 25%
-of random guessing.
+Popularity is very uneven: *Frankenstein* had 146,193 downloads in 30 days, while half of the books
+had fewer than 4,197. Simple information about a book explains almost none of this: English books have
+a higher average only because of a few best-sellers (the medians are almost the same and the
+Mann-Whitney test finds no difference, p = 0.43), title length and title mood show no meaningful link,
+and time on the site has only a weak positive link (r = 0.15). The random forest predicts the popularity
+tier correctly for 27% of books, close to the 25% of random guessing.
 
 ![Distribution of downloads of the 5,000 most popular Gutenberg books](downloads_distribution.png)
 
