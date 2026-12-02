@@ -1,4 +1,3 @@
-# Beisen-Akan-potfolio
 # Beisen Akan — Data Science Portfolio
 
 ## About me
