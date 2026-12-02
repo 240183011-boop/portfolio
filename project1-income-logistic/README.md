@@ -29,12 +29,11 @@ Which of these factors are most strongly linked to high income?
 - Compared three penalty strengths (regularization) to check for overfitting.
 
 ## Main result
-The full model correctly classifies 85.4% of people in the test set. Always
-guessing "earns \$50K or less" would give 76.1%, so the model is clearly
-better. However, it finds only about 61% of the people who really earn
-more than \$50K (2,124 of 3,504). In the simple model, being married and having
-a higher education level are both linked to higher income (a link, not proof of cause).
-The penalty strength made almost no difference, so the model does not overfit.
+The full model correctly classifies 85.4% of people in the test set, compared with 76.1% for always
+guessing "earns \$50K or less", but it finds only about 61% of the people who really earn more than
+\$50K (2,124 of 3,504). In the simple model, being married and having a higher education level are
+both linked to higher income (a link, not proof of cause). The penalty strength made almost no
+difference, so the model does not overfit.
 
 ![Confusion matrix of the full model on the test set](confusion_matrix.png)
 
