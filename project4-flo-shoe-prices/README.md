@@ -11,7 +11,7 @@ common, the most expensive and the most often on sale?
 
 ## Data
 - Source: collected with our own web scraper (requests, BeautifulSoup) from the shoe catalog
-  at flo.com.kz on 2 December 2026.
+  at flo.com.kz on 10 December 2025.
 - One row is one product: name, brand, current price and discount. Prices are in Kazakhstani tenge (KZT).
 - Raw data: 6,429 rows and 4 variables; after removing duplicates: 4,303 products.
 - After cleaning: 10 columns, including color, shoe type, gender group, price before the discount
