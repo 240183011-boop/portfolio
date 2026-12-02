@@ -10,8 +10,8 @@ This portfolio shows my data analysis projects in Python.
 - **Programming:** Python
 - **Data collection:** web scraping (requests, BeautifulSoup)
 - **Data analysis:** pandas, NumPy, data cleaning
-- **Databases:** SQL (joins, aggregation, subqueries), database design (ER diagrams,
-  normalization to 3NF), SQLite
+- **Databases:** SQL (joins, aggregation, subqueries), database design (entity-relationship
+  diagrams, normalization to third normal form), SQLite
 - **Statistics:** hypothesis testing (t-test, Mann-Whitney, correlation tests) with SciPy
 - **Machine learning:** scikit-learn, logistic regression, regularization, random forest,
   model evaluation (accuracy, recall, confusion matrix)
