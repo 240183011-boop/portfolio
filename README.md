@@ -8,16 +8,22 @@ This portfolio shows my data analysis projects in Python.
 
 ## Skills
 - **Programming:** Python
-- **Data analysis:** pandas, NumPy
-- **Statistics and machine learning:** scikit-learn, logistic regression, regularization,
+- **Data collection:** web scraping (requests, BeautifulSoup)
+- **Data analysis:** pandas, NumPy, data cleaning
+- **Statistics:** hypothesis testing (t-test, Mann-Whitney, correlation tests) with SciPy
+- **Machine learning:** scikit-learn, logistic regression, regularization, random forest,
   model evaluation (accuracy, recall, confusion matrix)
-- **Data visualization:** matplotlib
+- **Data visualization:** matplotlib, seaborn, Streamlit dashboards
+- **Text analysis:** word clouds, sentiment analysis (TextBlob)
 - **Tools:** Jupyter Notebook, Google Colab, Git and GitHub
 
 ## Projects
 1. **[Predicting High Income with Logistic Regression](project1-income-logistic/)** —
    predicts whether a person earns more than \$50K a year from 1994 US Census data
    (logistic regression, 85.4% accuracy on new data).
+2. **[What Makes a Project Gutenberg Book Popular?](project2-gutenberg-popularity/)** —
+   web scraping of the 5,000 most downloaded free e-books, hypothesis tests and a random forest
+   show that basic book information explains almost none of a book's popularity (team project).
 
 ## Education
 - **SDU University** — Statistics and Data Science, 3rd year
