@@ -4,6 +4,10 @@
 
 **Team project** with Alpamys Kalym, Yernar Tashkenbay, Dinmukhammed Akhmet and Laila Mukhambetova.
 
+**My role:** I did all of the analysis and made all of the charts: prices, discounts, gender groups,
+colors, brands and shoe types (sections 4-9 of the notebook), including the finding that boots are
+discounted less often in December. My teammates built the web scraper and the data cleaning.
+
 ## Question
 How are shoes priced and discounted in the online store of FLO, a shoe retailer in Kazakhstan?
 Which groups of products (women's, men's or kids' shoes, colors, brands, shoe types) are the most
