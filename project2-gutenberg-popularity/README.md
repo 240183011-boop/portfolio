@@ -4,6 +4,11 @@
 
 **Team project** with Aisultan Sultangaziyev, Khamza Azamatuly and Diana Akhmet.
 
+**My role:** I did the exploratory data analysis and the statistical tests: the summary statistics,
+the charts of downloads, languages, authors, title length and time online, and the three hypothesis
+tests on language, title length and time online. My teammates built the web scraper, cleaned the data
+and made the machine learning model, the text analysis and the dashboard.
+
 ## Question
 Project Gutenberg is a free online library of public-domain books. Which simple features of a
 book (language, title length, how long it has been on the site, the mood of its title) are
